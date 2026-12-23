@@ -1,416 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-08-04",
-      "repos": {
-        "huggingface/AnyLanguageModel": {
-          "forks": 84,
-          "pushed_at": "2026-08-01T15:26:45Z",
-          "stars": 915
-        },
-        "huggingface/Mongoku": {
-          "forks": 107,
-          "pushed_at": "2026-08-03T21:48:29Z",
-          "stars": 1418
-        },
-        "huggingface/OpenEnv": {
-          "forks": 418,
-          "pushed_at": "2026-08-04T02:53:23Z",
-          "stars": 2469
-        },
-        "huggingface/Repo2RLEnv": {
-          "forks": 72,
-          "pushed_at": "2026-07-27T09:55:48Z",
-          "stars": 480
-        },
-        "huggingface/accelerate": {
-          "forks": 1424,
-          "pushed_at": "2026-08-03T07:59:14Z",
-          "stars": 9807
-        },
-        "huggingface/agents-course": {
-          "forks": 2186,
-          "pushed_at": "2026-06-30T00:53:26Z",
-          "stars": 30651
-        },
-        "huggingface/ai-deadlines": {
-          "forks": 75,
-          "pushed_at": "2026-07-16T10:38:31Z",
-          "stars": 346
-        },
-        "huggingface/aisheets": {
-          "forks": 140,
-          "pushed_at": "2026-05-26T10:33:23Z",
-          "stars": 1637
-        },
-        "huggingface/alignment-handbook": {
-          "forks": 491,
-          "pushed_at": "2026-05-26T10:32:37Z",
-          "stars": 5653
-        },
-        "huggingface/audio-transformers-course": {
-          "forks": 154,
-          "pushed_at": "2026-05-26T10:32:23Z",
-          "stars": 511
-        },
-        "huggingface/autotrain-advanced": {
-          "forks": 628,
-          "pushed_at": "2026-07-21T09:55:09Z",
-          "stars": 4598
-        },
-        "huggingface/blog": {
-          "forks": 1043,
-          "pushed_at": "2026-07-31T07:42:08Z",
-          "stars": 3489
-        },
-        "huggingface/candle": {
-          "forks": 1694,
-          "pushed_at": "2026-07-30T06:00:09Z",
-          "stars": 20836
-        },
-        "huggingface/carbon": {
-          "forks": 27,
-          "pushed_at": "2026-06-06T08:54:27Z",
-          "stars": 203
-        },
-        "huggingface/chat-ui": {
-          "forks": 1661,
-          "pushed_at": "2026-08-03T17:54:30Z",
-          "stars": 10864
-        },
-        "huggingface/computer-vision-course": {
-          "forks": 242,
-          "pushed_at": "2026-05-26T10:32:39Z",
-          "stars": 864
-        },
-        "huggingface/cookbook": {
-          "forks": 411,
-          "pushed_at": "2026-07-08T20:24:38Z",
-          "stars": 2705
-        },
-        "huggingface/course": {
-          "forks": 1382,
-          "pushed_at": "2026-07-06T10:02:48Z",
-          "stars": 4106
-        },
-        "huggingface/data-is-better-together": {
-          "forks": 28,
-          "pushed_at": "2026-06-09T03:24:07Z",
-          "stars": 275
-        },
-        "huggingface/dataset-viewer": {
-          "forks": 121,
-          "pushed_at": "2026-08-02T11:04:26Z",
-          "stars": 895
-        },
-        "huggingface/datasets": {
-          "forks": 3333,
-          "pushed_at": "2026-07-31T10:36:50Z",
-          "stars": 21802
-        },
-        "huggingface/datatrove": {
-          "forks": 287,
-          "pushed_at": "2026-07-31T13:20:02Z",
-          "stars": 3247
-        },
-        "huggingface/deep-rl-class": {
-          "forks": 808,
-          "pushed_at": "2026-05-26T10:31:58Z",
-          "stars": 4976
-        },
-        "huggingface/diffusers": {
-          "forks": 7205,
-          "pushed_at": "2026-08-04T05:18:01Z",
-          "stars": 34227
-        },
-        "huggingface/diffusion-models-class": {
-          "forks": 495,
-          "pushed_at": "2026-05-26T10:32:05Z",
-          "stars": 4348
-        },
-        "huggingface/evaluate": {
-          "forks": 330,
-          "pushed_at": "2026-07-06T13:22:00Z",
-          "stars": 2474
-        },
-        "huggingface/finetrainers": {
-          "forks": 141,
-          "pushed_at": "2026-05-26T10:33:13Z",
-          "stars": 1357
-        },
-        "huggingface/gpu-fryer": {
-          "forks": 26,
-          "pushed_at": "2026-05-26T10:33:26Z",
-          "stars": 402
-        },
-        "huggingface/gsplat.js": {
-          "forks": 110,
-          "pushed_at": "2026-05-26T10:32:43Z",
-          "stars": 1651
-        },
-        "huggingface/gym-aloha": {
-          "forks": 53,
-          "pushed_at": "2026-06-10T08:49:01Z",
-          "stars": 214
-        },
-        "huggingface/gym-hil": {
-          "forks": 54,
-          "pushed_at": "2026-06-10T08:50:22Z",
-          "stars": 230
-        },
-        "huggingface/hf-hub": {
-          "forks": 126,
-          "pushed_at": "2026-08-03T20:53:44Z",
-          "stars": 317
-        },
-        "huggingface/hf-mcp-server": {
-          "forks": 90,
-          "pushed_at": "2026-08-03T19:39:54Z",
-          "stars": 274
-        },
-        "huggingface/hf-mount": {
-          "forks": 63,
-          "pushed_at": "2026-07-26T08:53:04Z",
-          "stars": 776
-        },
-        "huggingface/hf_transfer": {
-          "forks": 41,
-          "pushed_at": "2026-05-26T10:32:11Z",
-          "stars": 578
-        },
-        "huggingface/hub-docs": {
-          "forks": 479,
-          "pushed_at": "2026-08-04T04:06:02Z",
-          "stars": 580
-        },
-        "huggingface/huggingface.js": {
-          "forks": 808,
-          "pushed_at": "2026-08-04T04:06:46Z",
-          "stars": 2482
-        },
-        "huggingface/huggingface_hub": {
-          "forks": 1121,
-          "pushed_at": "2026-08-03T23:10:28Z",
-          "stars": 3780
-        },
-        "huggingface/kernels": {
-          "forks": 117,
-          "pushed_at": "2026-08-03T18:49:27Z",
-          "stars": 721
-        },
-        "huggingface/lerobot": {
-          "forks": 5297,
-          "pushed_at": "2026-08-04T06:58:53Z",
-          "stars": 26373
-        },
-        "huggingface/lighteval": {
-          "forks": 521,
-          "pushed_at": "2026-06-29T13:03:33Z",
-          "stars": 2504
-        },
-        "huggingface/llm-ls": {
-          "forks": 71,
-          "pushed_at": "2026-05-26T10:32:35Z",
-          "stars": 879
-        },
-        "huggingface/llm-vscode": {
-          "forks": 142,
-          "pushed_at": "2026-05-26T10:32:20Z",
-          "stars": 1313
-        },
-        "huggingface/llm.nvim": {
-          "forks": 60,
-          "pushed_at": "2026-05-26T10:32:29Z",
-          "stars": 1185
-        },
-        "huggingface/mcp-course": {
-          "forks": 260,
-          "pushed_at": "2026-05-26T10:33:39Z",
-          "stars": 909
-        },
-        "huggingface/meshgen": {
-          "forks": 77,
-          "pushed_at": "2026-05-26T10:33:14Z",
-          "stars": 906
-        },
-        "huggingface/ml-intern": {
-          "forks": 1163,
-          "pushed_at": "2026-07-30T22:54:26Z",
-          "stars": 10710
-        },
-        "huggingface/nanotron": {
-          "forks": 327,
-          "pushed_at": "2026-05-26T10:32:37Z",
-          "stars": 2771
-        },
-        "huggingface/nanowhale": {
-          "forks": 44,
-          "pushed_at": "2026-05-04T16:50:36Z",
-          "stars": 382
-        },
-        "huggingface/nfsserve": {
-          "forks": 90,
-          "pushed_at": "2026-06-18T06:58:03Z",
-          "stars": 754
-        },
-        "huggingface/notebooks": {
-          "forks": 1832,
-          "pushed_at": "2026-07-31T17:59:32Z",
-          "stars": 4589
-        },
-        "huggingface/open_asr_leaderboard": {
-          "forks": 117,
-          "pushed_at": "2026-07-31T15:01:05Z",
-          "stars": 235
-        },
-        "huggingface/optimum": {
-          "forks": 667,
-          "pushed_at": "2026-08-03T15:55:59Z",
-          "stars": 3456
-        },
-        "huggingface/optimum-benchmark": {
-          "forks": 62,
-          "pushed_at": "2026-05-26T10:32:29Z",
-          "stars": 338
-        },
-        "huggingface/optimum-habana": {
-          "forks": 274,
-          "pushed_at": "2026-08-03T06:18:30Z",
-          "stars": 212
-        },
-        "huggingface/optimum-intel": {
-          "forks": 257,
-          "pushed_at": "2026-08-03T14:57:57Z",
-          "stars": 611
-        },
-        "huggingface/optimum-neuron": {
-          "forks": 96,
-          "pushed_at": "2026-06-15T19:21:12Z",
-          "stars": 267
-        },
-        "huggingface/optimum-nvidia": {
-          "forks": 103,
-          "pushed_at": "2026-05-26T10:32:41Z",
-          "stars": 1037
-        },
-        "huggingface/optimum-quanto": {
-          "forks": 91,
-          "pushed_at": "2026-07-28T17:54:22Z",
-          "stars": 1052
-        },
-        "huggingface/peft": {
-          "forks": 2419,
-          "pushed_at": "2026-08-03T14:54:59Z",
-          "stars": 21497
-        },
-        "huggingface/pytorch-image-models": {
-          "forks": 5183,
-          "pushed_at": "2026-07-27T21:10:58Z",
-          "stars": 37040
-        },
-        "huggingface/ratchet": {
-          "forks": 44,
-          "pushed_at": "2026-05-26T10:32:47Z",
-          "stars": 768
-        },
-        "huggingface/responses.js": {
-          "forks": 30,
-          "pushed_at": "2026-08-01T08:26:14Z",
-          "stars": 234
-        },
-        "huggingface/screenenv": {
-          "forks": 41,
-          "pushed_at": "2026-05-26T10:33:51Z",
-          "stars": 453
-        },
-        "huggingface/search-and-learn": {
-          "forks": 131,
-          "pushed_at": "2026-05-26T10:33:21Z",
-          "stars": 1131
-        },
-        "huggingface/sentence-transformers": {
-          "forks": 2846,
-          "pushed_at": "2026-08-03T11:27:22Z",
-          "stars": 18967
-        },
-        "huggingface/setfit": {
-          "forks": 262,
-          "pushed_at": "2026-05-26T10:31:59Z",
-          "stars": 2777
-        },
-        "huggingface/skills": {
-          "forks": 721,
-          "pushed_at": "2026-08-03T18:54:36Z",
-          "stars": 10894
-        },
-        "huggingface/smol-course": {
-          "forks": 2280,
-          "pushed_at": "2026-05-26T10:33:20Z",
-          "stars": 6713
-        },
-        "huggingface/smolagents": {
-          "forks": 2830,
-          "pushed_at": "2026-07-21T18:35:00Z",
-          "stars": 28660
-        },
-        "huggingface/smollm": {
-          "forks": 302,
-          "pushed_at": "2026-05-26T10:33:16Z",
-          "stars": 3862
-        },
-        "huggingface/speech-to-speech": {
-          "forks": 1324,
-          "pushed_at": "2026-08-03T15:20:05Z",
-          "stars": 10789
-        },
-        "huggingface/swift-transformers": {
-          "forks": 201,
-          "pushed_at": "2026-07-28T14:55:07Z",
-          "stars": 1351
-        },
-        "huggingface/tau": {
-          "forks": 244,
-          "pushed_at": "2026-08-03T23:15:46Z",
-          "stars": 2176
-        },
-        "huggingface/text-embeddings-inference": {
-          "forks": 421,
-          "pushed_at": "2026-07-24T13:47:50Z",
-          "stars": 4971
-        },
-        "huggingface/tokenizers": {
-          "forks": 1161,
-          "pushed_at": "2026-08-04T05:41:42Z",
-          "stars": 10944
-        },
-        "huggingface/transformers": {
-          "forks": 34113,
-          "pushed_at": "2026-08-04T06:58:51Z",
-          "stars": 163316
-        },
-        "huggingface/transformers.js": {
-          "forks": 1173,
-          "pushed_at": "2026-07-31T13:17:52Z",
-          "stars": 16227
-        },
-        "huggingface/trl": {
-          "forks": 2889,
-          "pushed_at": "2026-08-04T02:35:49Z",
-          "stars": 18993
-        },
-        "huggingface/upskill": {
-          "forks": 90,
-          "pushed_at": "2026-05-26T10:34:22Z",
-          "stars": 722
-        },
-        "huggingface/xet-core": {
-          "forks": 87,
-          "pushed_at": "2026-08-03T22:43:25Z",
-          "stars": 548
-        }
-      }
-    },
-    {
       "date": "2026-08-05",
       "repos": {
         "huggingface/AnyLanguageModel": {
@@ -57022,6 +56612,446 @@
           "forks": 133,
           "pushed_at": "2026-12-21T16:50:41Z",
           "stars": 661
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "repos": {
+        "huggingface/AnyLanguageModel": {
+          "forks": 113,
+          "pushed_at": "2026-12-22T21:17:06Z",
+          "stars": 1001
+        },
+        "huggingface/Mongoku": {
+          "forks": 115,
+          "pushed_at": "2026-12-16T16:28:32Z",
+          "stars": 1426
+        },
+        "huggingface/Repo2RLEnv": {
+          "forks": 144,
+          "pushed_at": "2026-12-22T19:21:18Z",
+          "stars": 905
+        },
+        "huggingface/accelerate": {
+          "forks": 1652,
+          "pushed_at": "2026-12-22T16:14:17Z",
+          "stars": 9993
+        },
+        "huggingface/agents-course": {
+          "forks": 2660,
+          "pushed_at": "2026-12-01T00:56:11Z",
+          "stars": 37002
+        },
+        "huggingface/ai-deadlines": {
+          "forks": 77,
+          "pushed_at": "2026-09-23T13:45:47Z",
+          "stars": 352
+        },
+        "huggingface/alignment-handbook": {
+          "forks": 500,
+          "pushed_at": "2026-09-23T14:09:25Z",
+          "stars": 5736
+        },
+        "huggingface/audio-transformers-course": {
+          "forks": 163,
+          "pushed_at": "2026-11-17T16:05:47Z",
+          "stars": 542
+        },
+        "huggingface/autotrain-advanced": {
+          "forks": 629,
+          "pushed_at": "2026-11-20T03:54:42Z",
+          "stars": 4623
+        },
+        "huggingface/blog": {
+          "forks": 1081,
+          "pushed_at": "2026-12-22T17:09:45Z",
+          "stars": 3610
+        },
+        "huggingface/candle": {
+          "forks": 1946,
+          "pushed_at": "2026-12-17T12:10:04Z",
+          "stars": 21593
+        },
+        "huggingface/carbon": {
+          "forks": 42,
+          "pushed_at": "2026-11-01T06:34:32Z",
+          "stars": 270
+        },
+        "huggingface/chat-ui": {
+          "forks": 1748,
+          "pushed_at": "2026-12-22T09:53:10Z",
+          "stars": 11087
+        },
+        "huggingface/computer-vision-course": {
+          "forks": 251,
+          "pushed_at": "2026-11-16T15:46:24Z",
+          "stars": 926
+        },
+        "huggingface/cookbook": {
+          "forks": 443,
+          "pushed_at": "2026-11-17T19:34:49Z",
+          "stars": 2797
+        },
+        "huggingface/course": {
+          "forks": 1520,
+          "pushed_at": "2026-11-17T17:24:43Z",
+          "stars": 4471
+        },
+        "huggingface/data-is-better-together": {
+          "forks": 31,
+          "pushed_at": "2026-11-03T03:23:56Z",
+          "stars": 278
+        },
+        "huggingface/dataset-viewer": {
+          "forks": 155,
+          "pushed_at": "2026-12-22T17:48:06Z",
+          "stars": 917
+        },
+        "huggingface/datasets": {
+          "forks": 3757,
+          "pushed_at": "2026-12-17T13:34:34Z",
+          "stars": 22305
+        },
+        "huggingface/datatrove": {
+          "forks": 337,
+          "pushed_at": "2026-12-14T14:40:20Z",
+          "stars": 3470
+        },
+        "huggingface/deep-rl-class": {
+          "forks": 825,
+          "pushed_at": "2026-11-17T06:24:34Z",
+          "stars": 5123
+        },
+        "huggingface/diffusers": {
+          "forks": 7622,
+          "pushed_at": "2026-12-23T06:10:03Z",
+          "stars": 35180
+        },
+        "huggingface/diffusers.js": {
+          "forks": 31,
+          "pushed_at": "2026-12-22T02:51:15Z",
+          "stars": 321
+        },
+        "huggingface/diffusion-models-class": {
+          "forks": 501,
+          "pushed_at": "2026-11-17T06:14:19Z",
+          "stars": 4405
+        },
+        "huggingface/evaluate": {
+          "forks": 404,
+          "pushed_at": "2026-11-16T20:56:13Z",
+          "stars": 2498
+        },
+        "huggingface/finetrainers": {
+          "forks": 145,
+          "pushed_at": "2026-09-23T12:32:42Z",
+          "stars": 1367
+        },
+        "huggingface/funes": {
+          "forks": 68,
+          "pushed_at": "2026-12-18T11:45:15Z",
+          "stars": 867
+        },
+        "huggingface/gpu-fryer": {
+          "forks": 30,
+          "pushed_at": "2026-09-24T08:32:13Z",
+          "stars": 420
+        },
+        "huggingface/gsplat.js": {
+          "forks": 110,
+          "pushed_at": "2026-09-24T08:32:28Z",
+          "stars": 1679
+        },
+        "huggingface/gym-aloha": {
+          "forks": 54,
+          "pushed_at": "2026-10-12T13:04:09Z",
+          "stars": 223
+        },
+        "huggingface/gym-hil": {
+          "forks": 60,
+          "pushed_at": "2026-12-10T13:00:49Z",
+          "stars": 243
+        },
+        "huggingface/gym-pusht": {
+          "forks": 46,
+          "pushed_at": "2026-10-12T11:19:20Z",
+          "stars": 218
+        },
+        "huggingface/hf-hub": {
+          "forks": 156,
+          "pushed_at": "2026-12-22T20:43:44Z",
+          "stars": 354
+        },
+        "huggingface/hf-mcp-server": {
+          "forks": 113,
+          "pushed_at": "2026-12-22T20:23:14Z",
+          "stars": 332
+        },
+        "huggingface/hf-mount": {
+          "forks": 76,
+          "pushed_at": "2026-12-21T16:39:50Z",
+          "stars": 843
+        },
+        "huggingface/hf_transfer": {
+          "forks": 43,
+          "pushed_at": "2026-09-29T07:59:18Z",
+          "stars": 585
+        },
+        "huggingface/hub-docs": {
+          "forks": 566,
+          "pushed_at": "2026-12-22T10:46:44Z",
+          "stars": 638
+        },
+        "huggingface/huggingface.js": {
+          "forks": 1220,
+          "pushed_at": "2026-12-23T03:13:24Z",
+          "stars": 2655
+        },
+        "huggingface/huggingface_hub": {
+          "forks": 1420,
+          "pushed_at": "2026-12-22T11:01:12Z",
+          "stars": 4163
+        },
+        "huggingface/kernels": {
+          "forks": 153,
+          "pushed_at": "2026-12-22T07:45:58Z",
+          "stars": 819
+        },
+        "huggingface/leLab": {
+          "forks": 102,
+          "pushed_at": "2026-12-16T20:43:21Z",
+          "stars": 219
+        },
+        "huggingface/lerobot": {
+          "forks": 6325,
+          "pushed_at": "2026-12-23T03:26:47Z",
+          "stars": 29641
+        },
+        "huggingface/lighteval": {
+          "forks": 664,
+          "pushed_at": "2026-11-18T00:35:15Z",
+          "stars": 2615
+        },
+        "huggingface/llm-ls": {
+          "forks": 72,
+          "pushed_at": "2026-09-23T12:33:55Z",
+          "stars": 889
+        },
+        "huggingface/llm-vscode": {
+          "forks": 142,
+          "pushed_at": "2026-09-23T13:15:39Z",
+          "stars": 1312
+        },
+        "huggingface/llm.nvim": {
+          "forks": 63,
+          "pushed_at": "2026-11-06T19:50:24Z",
+          "stars": 1196
+        },
+        "huggingface/mcp-course": {
+          "forks": 269,
+          "pushed_at": "2026-11-17T14:14:37Z",
+          "stars": 938
+        },
+        "huggingface/meshgen": {
+          "forks": 86,
+          "pushed_at": "2026-10-22T13:59:53Z",
+          "stars": 958
+        },
+        "huggingface/nanotron": {
+          "forks": 353,
+          "pushed_at": "2026-10-08T08:18:54Z",
+          "stars": 2892
+        },
+        "huggingface/nfsserve": {
+          "forks": 105,
+          "pushed_at": "2026-10-20T10:23:33Z",
+          "stars": 779
+        },
+        "huggingface/notebooks": {
+          "forks": 1846,
+          "pushed_at": "2026-12-21T14:15:30Z",
+          "stars": 4684
+        },
+        "huggingface/open-r1": {
+          "forks": 2448,
+          "pushed_at": "2026-10-26T12:18:39Z",
+          "stars": 26502
+        },
+        "huggingface/open_asr_leaderboard": {
+          "forks": 205,
+          "pushed_at": "2026-12-22T21:00:31Z",
+          "stars": 296
+        },
+        "huggingface/oppi": {
+          "forks": 13,
+          "pushed_at": "2026-12-22T14:51:01Z",
+          "stars": 267
+        },
+        "huggingface/optimum": {
+          "forks": 730,
+          "pushed_at": "2026-12-14T15:54:34Z",
+          "stars": 3553
+        },
+        "huggingface/optimum-benchmark": {
+          "forks": 68,
+          "pushed_at": "2026-11-10T13:07:21Z",
+          "stars": 340
+        },
+        "huggingface/optimum-habana": {
+          "forks": 274,
+          "pushed_at": "2026-12-14T02:16:32Z",
+          "stars": 213
+        },
+        "huggingface/optimum-intel": {
+          "forks": 322,
+          "pushed_at": "2026-12-22T10:31:39Z",
+          "stars": 643
+        },
+        "huggingface/optimum-neuron": {
+          "forks": 100,
+          "pushed_at": "2026-12-16T17:12:33Z",
+          "stars": 271
+        },
+        "huggingface/optimum-nvidia": {
+          "forks": 107,
+          "pushed_at": "2026-09-24T12:17:04Z",
+          "stars": 1042
+        },
+        "huggingface/optimum-quanto": {
+          "forks": 107,
+          "pushed_at": "2026-12-15T19:58:53Z",
+          "stars": 1060
+        },
+        "huggingface/paperswithcode": {
+          "forks": 51,
+          "pushed_at": "2026-12-22T16:33:38Z",
+          "stars": 399
+        },
+        "huggingface/peft": {
+          "forks": 2755,
+          "pushed_at": "2026-12-22T11:42:28Z",
+          "stars": 22051
+        },
+        "huggingface/pwc-cli": {
+          "forks": 18,
+          "pushed_at": "2026-12-18T03:23:24Z",
+          "stars": 230
+        },
+        "huggingface/pybot": {
+          "forks": 153,
+          "pushed_at": "2026-11-16T11:07:29Z",
+          "stars": 1354
+        },
+        "huggingface/pytorch-image-models": {
+          "forks": 5254,
+          "pushed_at": "2026-12-22T02:23:51Z",
+          "stars": 37367
+        },
+        "huggingface/ratchet": {
+          "forks": 47,
+          "pushed_at": "2026-09-24T08:32:20Z",
+          "stars": 776
+        },
+        "huggingface/responses.js": {
+          "forks": 34,
+          "pushed_at": "2026-12-08T11:43:37Z",
+          "stars": 241
+        },
+        "huggingface/safeagents": {
+          "forks": 52,
+          "pushed_at": "2026-12-21T10:15:06Z",
+          "stars": 470
+        },
+        "huggingface/screenenv": {
+          "forks": 45,
+          "pushed_at": "2026-09-24T08:34:22Z",
+          "stars": 461
+        },
+        "huggingface/search-and-learn": {
+          "forks": 129,
+          "pushed_at": "2026-09-23T12:45:56Z",
+          "stars": 1134
+        },
+        "huggingface/sentence-transformers": {
+          "forks": 3152,
+          "pushed_at": "2026-12-22T15:07:18Z",
+          "stars": 19420
+        },
+        "huggingface/setfit": {
+          "forks": 280,
+          "pushed_at": "2026-11-17T20:25:01Z",
+          "stars": 2888
+        },
+        "huggingface/skills": {
+          "forks": 835,
+          "pushed_at": "2026-12-17T13:46:03Z",
+          "stars": 11553
+        },
+        "huggingface/smol-course": {
+          "forks": 2281,
+          "pushed_at": "2026-11-17T20:44:29Z",
+          "stars": 6847
+        },
+        "huggingface/smolagents": {
+          "forks": 3397,
+          "pushed_at": "2026-12-22T18:34:07Z",
+          "stars": 30946
+        },
+        "huggingface/smollm": {
+          "forks": 337,
+          "pushed_at": "2026-10-06T23:24:19Z",
+          "stars": 3990
+        },
+        "huggingface/speech-to-speech": {
+          "forks": 1726,
+          "pushed_at": "2026-12-18T13:30:24Z",
+          "stars": 14002
+        },
+        "huggingface/swift-transformers": {
+          "forks": 228,
+          "pushed_at": "2026-11-06T11:11:20Z",
+          "stars": 1370
+        },
+        "huggingface/tau": {
+          "forks": 413,
+          "pushed_at": "2026-12-21T17:34:39Z",
+          "stars": 3124
+        },
+        "huggingface/text-embeddings-inference": {
+          "forks": 491,
+          "pushed_at": "2026-12-08T14:44:30Z",
+          "stars": 5181
+        },
+        "huggingface/tokenizers": {
+          "forks": 1331,
+          "pushed_at": "2026-12-22T23:24:56Z",
+          "stars": 11450
+        },
+        "huggingface/transformers": {
+          "forks": 35584,
+          "pushed_at": "2026-12-23T05:44:12Z",
+          "stars": 170173
+        },
+        "huggingface/transformers.js": {
+          "forks": 1267,
+          "pushed_at": "2026-12-23T05:27:41Z",
+          "stars": 16524
+        },
+        "huggingface/trl": {
+          "forks": 3232,
+          "pushed_at": "2026-12-23T06:15:31Z",
+          "stars": 20067
+        },
+        "huggingface/upskill": {
+          "forks": 92,
+          "pushed_at": "2026-10-27T15:15:22Z",
+          "stars": 776
+        },
+        "huggingface/xet-core": {
+          "forks": 135,
+          "pushed_at": "2026-12-23T00:50:50Z",
+          "stars": 662
         }
       }
     }
