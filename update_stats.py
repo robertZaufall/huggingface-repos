@@ -69,6 +69,7 @@ AUTO_KEYWORD_TERMS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("Education", ("course", "tutorial", "cookbook")),
     ("Genomics", ("genomic", "genomics", "carbon")),
     ("Browser ML", ("browser ml", "browser")),
+    ("MCP", ("mcp", "model context protocol")),
 )
 SUBSTRING_KEYWORDS: set[str] = set()
 # Fallback descriptions for qualifying repos whose GitHub description is empty.
@@ -81,6 +82,8 @@ README_DESCRIPTION_FALLBACKS: dict[str, str] = {
     "huggingface-llama-recipes": "Minimal recipes to get started quickly with Llama 3.x models (3.1, 3.2, 3.3).",
     "mcp-course": "The Model Context Protocol (MCP) Course: from MCP basics to a final project implementing MCP in an AI application.",
     "lerobot-humanoid": "LeRobot humanoid workspace grouping the full project from mechanical/control co-design and hardware build assets to robot models, simulation and deployment.",
+    # README evidence 2026-12-31.
+    "msgboard": "Message board for people and agents, with a web interface, an HTTP API and a Python client.",
 }
 
 
